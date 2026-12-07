@@ -21,6 +21,6 @@ jobs:
           pip install -r requirements.txt
 
       - name: run unit tests
-        run: python -m unittest -v test
+        run: python -m unittest -v tests
 
       
